@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2_Score
+Random Forest,24063.64,33344.42,-0.2798
+Linear Regression,21945.01,28178.65,0.086
+Previous Month,22729.35,24955.85,0.2831
+Seasonal Naive,29476.69,39059.68,-0.7561
